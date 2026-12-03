@@ -1,0 +1,1169 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرم ثبت نام - دینا کالر</title>
+
+    <link rel="icon" href="../fruit/icon_256.ico">
+    <link rel="stylesheet" href="css/bootstrap.rtl.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+	
+/* فونت سایت */
+@font-face {
+    font-family: 'Vazir';
+    src: url('Vazir.eot');
+    src: url('Vazir.eot?#iefix') format('embedded-opentype'),
+         url('Vazir.woff2') format('woff2'),
+         url('Vazir.woff') format('woff'),
+         url('Vazir.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* تنظیمات عمومی */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    font-family: 'Vazir', sans-serif;
+    background: #071426;
+    color: white;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   هدر سایت
+========================= */
+
+.main {
+    width: 100%;
+    min-height: 600px;
+    background-image: url(bac.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.dina {
+    min-height: 600px;
+    background-color: #000000cf;
+    padding-top: 15px;
+}
+
+.menu {
+    width: 90%;
+    max-width: 1100px;
+    min-height: 67px;
+    color: #303030;
+    background: #f0f8ffb5;
+    margin: auto;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Vazir', sans-serif;
+}
+
+.menu-list {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 15px;
+}
+
+.menu-list > li {
+    cursor: pointer;
+}
+
+.logo {
+    width: 80px;
+    height: 43px;
+}
+
+.ico {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.ico img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.text {
+    width: 55%;
+    max-width: 700px;
+    text-align: center;
+    padding-top: 110px;
+    margin-right: 0;
+}
+
+.titr {
+    position: relative;
+    animation: titr1 2s ease-out forwards;
+}
+
+@keyframes titr1 {
+    from {
+        left: 0;
+        opacity: 0;
+    }
+
+    to {
+        left: 0;
+        opacity: 1;
+    }
+}
+
+.matn {
+    position: relative;
+    animation: mattn 2s ease-out 1s forwards;
+    opacity: 0;
+}
+
+@keyframes mattn {
+    from {
+        left: -50px;
+        opacity: 0;
+    }
+
+    to {
+        left: 0;
+        opacity: 1;
+    }
+}
+
+.matn p {
+    line-height: 2.2;
+    padding: 0 15px;
+}
+
+.but {
+    display: inline-block;
+    width: 110px;
+    padding: 10px 20px;
+    background-color: #f2c75c;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.but a {
+    text-decoration: none;
+    color: #000;
+}
+
+.but:hover {
+    background-color: #cc7de6;
+    transform: translateY(-4px);
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    position: relative;
+    animation: icco 6s infinite ease-in-out;
+}
+
+.icon img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+@keyframes icco {
+    0%, 100% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(50px);
+    }
+}
+
+
+/* =========================
+   پس زمینه فرم
+========================= */
+
+.form-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    padding: 65px 20px 90px;
+    background:
+        radial-gradient(circle at 10% 10%, #123c7040, transparent 35%),
+        radial-gradient(circle at 90% 80%, #6b37a52b, transparent 35%),
+        #071426;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* عنوان اصلی */
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.heading-line {
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: #f2c75c;
+    border-radius: 10px;
+    margin: 0 auto 20px;
+}
+
+.form-heading h1 {
+    color: #f2c75c;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.form-heading p {
+    color: #a9c8dc;
+    font-size: 14px;
+    line-height: 2;
+}
+
+
+/* =========================
+   کارت های فرم
+========================= */
+
+.form-card {
+    width: 100%;
+    background: linear-gradient(
+        135deg,
+        #142c46d9,
+        #101c32ed
+    );
+
+    border: 1px solid #89cfef38;
+    border-radius: 20px;
+
+    padding: 30px;
+    margin-bottom: 28px;
+
+    box-shadow: 0 12px 35px #00000035;
+
+    transition: 0.3s;
+}
+
+.form-card:hover {
+    border-color: #89cfef80;
+    box-shadow: 0 15px 40px #00000055;
+}
+
+
+/* عنوان هر بخش */
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    padding-bottom: 22px;
+    margin-bottom: 28px;
+
+    border-bottom: 1px solid #89cfef30;
+}
+
+.section-number {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-shrink: 0;
+
+    background: #89cfef20;
+    border: 1px solid #89cfef70;
+    border-radius: 14px;
+
+    color: #89cfef;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: 19px;
+    color: #f2c75c;
+    margin: 0 0 8px;
+}
+
+.section-heading p {
+    color: #9cb5ca;
+    font-size: 12px;
+    margin: 0;
+}
+
+
+/* =========================
+   چیدمان فیلدها
+========================= */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 22px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 10px;
+}
+
+.field > label {
+    color: #d9e8f3;
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 1.9;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+
+/* ورودی ها و سلکت ها */
+
+.field input:not([type="radio"]),
+.field select {
+    width: 100%;
+    height: 49px;
+
+    background: #09182c;
+    border: 1px solid #89cfef40;
+    border-radius: 10px;
+
+    padding: 0 14px;
+
+    color: #fff;
+    font-family: 'Vazir', sans-serif;
+    font-size: 13px;
+
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.field input::placeholder {
+    color: #71879d;
+    font-size: 12px;
+}
+
+.field input:focus,
+.field select:focus {
+    border-color: #89cfef;
+    background: #102b45;
+    box-shadow: 0 0 0 3px #89cfef20;
+}
+
+.field select {
+    cursor: pointer;
+}
+
+.field select option {
+    background: #10233a;
+    color: white;
+}
+
+
+/* گروه تاریخ و ساعت */
+
+.input-group {
+    display: flex;
+    gap: 10px;
+}
+
+.input-group input {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* رادیو باتن */
+
+.radio-box {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+
+    min-height: 49px;
+    padding: 0 15px;
+
+    background: #09182c;
+    border: 1px solid #89cfef40;
+    border-radius: 10px;
+}
+
+.radio-box label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #d9e8f3;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.radio-box input {
+    accent-color: #89cfef;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   دکمه ثبت
+========================= */
+
+.form-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    padding: 25px 30px;
+
+    background: #142c46b0;
+    border: 1px solid #89cfef35;
+    border-radius: 18px;
+}
+
+.security-text {
+    color: #a8c4d8;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.security-text span {
+    font-size: 20px;
+}
+
+.submit-btn {
+    min-width: 180px;
+    padding: 14px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(135deg, #f2c75c, #e9a93d);
+
+    color: #17202c;
+    font-family: 'Vazir', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: linear-gradient(135deg, #89cfef, #58b5e4);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #89cfef35;
+}
+
+.submit-btn span {
+    font-size: 20px;
+}
+
+
+/* =========================
+   تبلت
+========================= */
+
+@media (max-width: 900px) {
+
+    .main {
+        min-height: 550px;
+    }
+
+    .dina {
+        min-height: 550px;
+    }
+
+    .menu {
+        width: 95%;
+    }
+
+    .menu-list {
+        gap: 12px;
+        font-size: 13px;
+    }
+
+    .text {
+        width: 75%;
+        margin: auto;
+        padding-top: 100px;
+    }
+
+    .form-wrapper {
+        padding: 45px 18px 60px;
+    }
+
+    .form-card {
+        padding: 25px;
+    }
+}
+
+
+/* =========================
+   موبایل
+========================= */
+
+@media (max-width: 600px) {
+
+    .main {
+        min-height: 500px;
+        background-position: center;
+    }
+
+    .dina {
+        min-height: 500px;
+        padding: 12px;
+    }
+
+    .menu {
+        width: 100%;
+        min-height: auto;
+        padding: 12px;
+    }
+
+    .menu-list {
+        justify-content: center;
+        gap: 15px;
+        font-size: 11px;
+    }
+
+    .logo {
+        width: 55px;
+        height: 35px;
+    }
+
+    .ico {
+        gap: 10px;
+    }
+
+    .ico img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .text {
+        width: 100%;
+        padding-top: 75px;
+    }
+
+    .text .titr font {
+        font-size: 35px;
+    }
+
+    .matn p {
+        font-size: 13px;
+        line-height: 2.3;
+    }
+
+    .icon {
+        gap: 15px;
+    }
+
+    .icon img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .form-wrapper {
+        padding: 40px 12px 50px;
+    }
+
+    .form-heading {
+        margin-bottom: 30px;
+    }
+
+    .form-heading h1 {
+        font-size: 23px;
+    }
+
+    .form-heading p {
+        font-size: 12px;
+    }
+
+    .form-card {
+        padding: 20px 15px;
+        border-radius: 15px;
+        margin-bottom: 20px;
+    }
+
+    .section-heading {
+        gap: 12px;
+        margin-bottom: 22px;
+        padding-bottom: 18px;
+    }
+
+    .section-number {
+        width: 40px;
+        height: 40px;
+        font-size: 13px;
+    }
+
+    .section-heading h2 {
+        font-size: 15px;
+    }
+
+    .section-heading p {
+        font-size: 10px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 19px;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .field > label {
+        font-size: 12px;
+    }
+
+    .field input:not([type="radio"]),
+    .field select {
+        height: 46px;
+        font-size: 12px;
+    }
+
+    .input-group {
+        flex-direction: column;
+    }
+
+    .radio-box {
+        min-height: 46px;
+    }
+
+    .form-footer {
+        padding: 20px 15px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .security-text {
+        font-size: 11px;
+        line-height: 2;
+    }
+
+    .submit-btn {
+        width: 100%;
+    }
+}
+
+
+/* موبایل های کوچک */
+
+@media (max-width: 360px) {
+
+    .menu-list {
+        gap: 9px;
+        font-size: 10px;
+    }
+
+    .form-heading h1 {
+        font-size: 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 13px;
+    }
+
+    .form-card {
+        padding: 17px 12px;
+    }
+}
+
+	</style>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        vazir: ['Vazir', 'sans-serif']
+                    },
+                    colors: {
+                        gold: '#f2c75c',
+                        skycustom: '#89cfef',
+                        navy: '#071426'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+<!-- هدر سایت -->
+<div class="main">
+    <div class="dina">
+        <div class="menu">
+            <ul class="menu-list">
+                <li>
+                    <img src="color.png" class="logo" alt="دینا کالر">
+                </li>
+                <li>خانه</li>
+                <li>محصولات</li>
+                <li>وبلاگ</li>
+                <li>ارتباط با ما</li>
+                <li>درباره ما</li>
+
+                <div class="ico">
+                    <li><img src="zare1.png" alt="حساب کاربری"></li>
+                    <li><img src="sabad.png" alt="سبد خرید"></li>
+                </div>
+            </ul>
+        </div>
+
+        <div class="text">
+            <div class="titr">
+                <font size="7" face="DimaMoalem Black" color="#f2c75c">
+                    <b>دینا کالر</b>
+                </font>
+            </div>
+
+            <div class="matn">
+                <p dir="rtl">
+                    <font size="4" face="atabay" color="#89cfef">
+                        اولین و بزرگترین فروشگاه خرید انواع رنگ چوب، اسپری دوپلی کالر،
+                        ورق های دکوراتیو، ابزارآلات برقی و شارژی و یراق، رزین،
+                        تینر فوری و پلی یورتان در ایران با سابقه درخشان و
+                        مشاوره تلفنی تخصصی رایگان.
+                    </font>
+                </p>
+            </div>
+
+            <div class="but">
+                <a href="#">خرید</a>
+            </div>
+
+            <br><br>
+
+            <div class="icon">
+                <img src="loca.png" alt="موقعیت">
+                <img src="zemant.png" alt="ضمانت">
+                <img src="bar.png" alt="ارسال">
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- فرم ثبت نام -->
+<main class="form-wrapper">
+
+    <div class="form-container">
+
+        <!-- عنوان فرم -->
+        <div class="form-heading">
+            <span class="heading-line"></span>
+            <h1>فرم اطلاعات ثبت نام</h1>
+            <p>لطفاً اطلاعات خود را با دقت و به صورت کامل وارد کنید.</p>
+        </div>
+
+        <form method="get" action="" class="space-y-8">
+
+            <!-- بخش اول -->
+            <section class="form-card">
+
+                <div class="section-heading">
+                    <span class="section-number">01</span>
+                    <div>
+                        <h2>اطلاعات ثبت نام</h2>
+                        <p>اطلاعات اولیه و مشخصات پرونده</p>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="field">
+                        <label>تاریخ</label>
+                        <input type="date" name="tarikh">
+                    </div>
+
+                    <div class="field">
+                        <label>تاریخ و ساعت ثبت نام</label>
+                        <div class="input-group">
+                            <input type="date" name="taarikh">
+                            <input type="time" name="time">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label>کد پیگیری ثبت نام</label>
+                        <input type="number" name="adad" placeholder="کد پیگیری را وارد کنید">
+                    </div>
+
+                    <div class="field">
+                        <label>شماره پرونده</label>
+                        <input type="number" name="ragham" placeholder="شماره پرونده">
+                    </div>
+
+                    <div class="field">
+                        <label>وضعیت سهمیه ایثارگری یا رزمندگی یا خانواده شهدا</label>
+                        <select name="dina">
+                            <option value="">انتخاب کنید</option>
+                            <option>شخص یا فرزند ایثارگر 5 درصد</option>
+                            <option>شخص یا فرزند ایثارگر 25 درصد</option>
+                            <option>شخص یا فرزند ایثارگر 75 درصد</option>
+                            <option>فرزند یا شخص رزمنده 5 درصد</option>
+                            <option>فرزند یا شخص رزمنده 25 درصد</option>
+                            <option>فرزند یا شخص رزمنده 75 درصد</option>
+                            <option>فرزند شهید</option>
+                            <option>آزاد</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>وضعیت سهمیه نهایی منطقه</label>
+                        <input type="text" name="mantagheh" placeholder="وضعیت سهمیه منطقه">
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- بخش دوم -->
+            <section class="form-card">
+
+                <div class="section-heading">
+                    <span class="section-number">02</span>
+                    <div>
+                        <h2>اطلاعات هویتی</h2>
+                        <p>مشخصات فردی و شناسنامه‌ای</p>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="field">
+                        <label>نام</label>
+                        <input type="text" name="firsname" placeholder="نام خود را وارد کنید">
+                    </div>
+
+                    <div class="field">
+                        <label>نام خانوادگی</label>
+                        <input type="text" name="lastname" placeholder="نام خانوادگی">
+                    </div>
+
+                    <div class="field">
+                        <label>نام پدر</label>
+                        <input type="text" name="dadname">
+                    </div>
+
+                    <div class="field">
+                        <label>شماره شناسنامه</label>
+                        <input type="number" name="sh-sh">
+                    </div>
+
+                    <div class="field full-width">
+                        <label>سری و سریال شناسنامه</label>
+                        <input type="text" name="s-sh">
+                    </div>
+
+                    <div class="field">
+                        <label>تاریخ تولد</label>
+                        <input type="date" name="birth">
+                    </div>
+
+                    <div class="field">
+                        <label>جنسیت</label>
+                        <div class="radio-box">
+                            <label>
+                                <input type="radio" name="jens2" value="ma">
+                                مرد
+                            </label>
+
+                            <label>
+                                <input type="radio" name="jens2" value="fe">
+                                زن
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label>کد ملی</label>
+                        <input type="number" name="k-m">
+                    </div>
+
+                    <div class="field">
+                        <label>محل تولد</label>
+                        <input type="text" name="m-t" placeholder="تهران-تهران-مرکزی">
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- بخش سوم -->
+            <section class="form-card">
+
+                <div class="section-heading">
+                    <span class="section-number">03</span>
+                    <div>
+                        <h2>اطلاعات تماس و محل اقامت</h2>
+                        <p>نشانی و راه‌های ارتباطی</p>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="field full-width">
+                        <label>نشانی محل اقامت</label>
+                        <input type="text" name="n-m" placeholder="استان: تهران، شهر: تهران">
+                    </div>
+
+                    <div class="field">
+                        <label>کد پستی</label>
+                        <input type="number" name="k-p" placeholder="کد پستی">
+                    </div>
+
+                    <div class="field">
+                        <label>تلفن ثابت</label>
+                        <input type="number" name="phone" placeholder="شماره تلفن ثابت">
+                    </div>
+
+                    <div class="field">
+                        <label>تلفن همراه</label>
+                        <input type="number" name="cellphone" placeholder="09170003344">
+                    </div>
+
+                    <div class="field">
+                        <label>پست الکترونیکی</label>
+                        <input type="email" name="email" placeholder="dinahj@email.com">
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- بخش چهارم -->
+            <section class="form-card">
+
+                <div class="section-heading">
+                    <span class="section-number">04</span>
+                    <div>
+                        <h2>اطلاعات سهمیه و وضعیت نظام وظیفه</h2>
+                        <p>اطلاعات مربوط به سهمیه‌های پذیرش</p>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="field">
+                        <label>نظام وظیفه</label>
+                        <select name="n-v">
+                            <option>نمیدونم چی بود گزینه هاش :)</option>
+                            <option>فقط میدونم باید گزینه بدممم</option>
+                            <option>هعی</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>داوطلب استفاده از سهمیه پذیرش</label>
+                        <input type="text" name="d-s">
+                    </div>
+
+                    <div class="field">
+                        <label>مدت حضور داوطلبانه در جبهه (ماه)</label>
+                        <select name="h-j">
+                            <option>12 ماه</option>
+                            <option>24 ماه</option>
+                            <option>6 ماه</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>کد پیگیری متقاضیان سهمیه رزمندگان</label>
+                        <input type="number" name="k-m">
+                    </div>
+
+                    <div class="field">
+                        <label>اتباع غیر ایرانی</label>
+                        <select name="atba">
+                            <option>افغانی</option>
+                            <option>عربی</option>
+                            <option>خارجی</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>کد 13 رقمی اتباع غیر ایرانی</label>
+                        <input type="number" name="kod">
+                    </div>
+
+                    <div class="field">
+                        <label>معلولیت</label>
+                        <select name="malol">
+                            <option>نابینا</option>
+                            <option>کم بینا</option>
+                            <option>ناشنوا</option>
+                            <option>کم شنوا</option>
+                            <option>معلول جسمی حرکتی</option>
+                            <option>هیچکدام</option>
+                        </select>
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- بخش پنجم -->
+            <section class="form-card">
+
+                <div class="section-heading">
+                    <span class="section-number">05</span>
+                    <div>
+                        <h2>اطلاعات تحصیلی</h2>
+                        <p>مشخصات مدارک و سوابق تحصیلی</p>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="field">
+                        <label>کد دانش آموزی مقطع دیپلم</label>
+                        <input type="number" name="k-d">
+                    </div>
+
+                    <div class="field">
+                        <label>دانش آموز یا فارغ التحصیل</label>
+                        <input type="text" name="dorf">
+                    </div>
+
+                    <div class="field full-width">
+                        <label>عنوان دیپلم</label>
+                        <input type="text" name="diplom">
+                    </div>
+
+                    <div class="field">
+                        <label>تاریخ اخذ مدرک دیپلم</label>
+                        <input type="date" name="t-a">
+                    </div>
+
+                    <div class="field">
+                        <label>معدل کل دیپلم</label>
+                        <input type="number" step="0.01" name="moadel">
+                    </div>
+
+                    <div class="field">
+                        <label>معدل کتبی نهایی دیپلم</label>
+                        <input type="text" name="m-k">
+                    </div>
+
+                    <div class="field">
+                        <label>کد بخش محل اخذ مدرک سال دوم دبیرستان</label>
+                        <input type="text" name="k-s2" placeholder="1607 | تهران-تهران-مرکزی">
+                    </div>
+
+                    <div class="field full-width">
+                        <label>عنوان مدرک پیش دانشگاهی</label>
+                        <input type="text" name="pish" placeholder="نرم افزار و شبکه">
+                    </div>
+
+                    <div class="field">
+                        <label>تاریخ اخذ مدرک پیش دانشگاهی</label>
+                        <input type="date" name="taarikh">
+                    </div>
+
+                    <div class="field">
+                        <label>معدل کل پیش دانشگاهی</label>
+                        <input type="number" name="k-d" step="0.01">
+                    </div>
+
+                    <div class="field">
+                        <label>کد منطقه یا ناحیه اخذ مدرک دیپلم</label>
+                        <input type="number" name="k-m" placeholder="1709">
+                    </div>
+
+                    <div class="field">
+                        <label>کد منطقه یا ناحیه اخذ مدرک پیش دانشگاهی</label>
+                        <input type="number" name="k-d">
+                    </div>
+
+                    <div class="field">
+                        <label>کد دانش آموزی مقطع پیش دانشگاهی</label>
+                        <input type="number" name="k-d">
+                    </div>
+
+                    <div class="field">
+                        <label>کد بخش محل اخذ مدرک دوره پیش دانشگاهی</label>
+                        <input type="number" name="k-d">
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- دکمه ثبت -->
+            <div class="form-footer">
+
+                <div class="security-text">
+                    <span>🔒</span>
+                    اطلاعات وارد شده با حفظ حریم خصوصی شما نگهداری می‌شوند.
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    ثبت اطلاعات
+                    <span>←</span>
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+</main>
+
+</body>
+</html>
